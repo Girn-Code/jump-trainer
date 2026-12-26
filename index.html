@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dunk training</title>
+<meta name="claude:search" content="A 12-month training app for learning to dunk a basketball. A person follows a 52-week plan, moves or skips sessions on a calendar, logs sets, weights and unscheduled workouts, records jump tests, and sees charts of touch height, training time and strength. Phone-first, burnt orange with a basketball hoop height gauge. Also: vertical jump program, workout log, workout tracker.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-title" content="Dunk">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#c2410c">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<claude-header id="top"><b>Dunk training</b><button id="gear" data-act="settings">Settings</button></claude-header>
+<p id="notice" role="status" hidden></p>
+<main id="view"><p class="pad">Loading your training…</p></main>
+<nav id="tabs" aria-label="Sections"></nav>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<dialog id="info" aria-labelledby="info-title"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="plan.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
